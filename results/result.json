@@ -1,0 +1,17 @@
+{
+ "name": "sslb_beit_3",
+ "group": "SSL_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe above random-init",
+ "metric": "linear-probe top-1 (36 classes)",
+ "value": 0.8903,
+ "chance": 0.5384,
+ "first10_loss": 4.86494,
+ "last10_loss": 1.75788,
+ "gpu_h": 0.041,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-30 13:19",
+ "notes": "BEiT-3 (Wang et al. 2023) vision branch: Multiway transformer blocks (shared self-attention, a vision-expert FFN; the language / vision-language experts unused without text) trained with the BEiT v2 masked-token objective (block mask 40 %); pre-training 4000 steps x 128 crops; probe on 26716 / 6699 crops; seed 777"
+}
